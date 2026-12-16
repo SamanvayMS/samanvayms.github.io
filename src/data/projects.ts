@@ -57,7 +57,7 @@ export const projects: Project[] = [
     proprietary: true,
     tags: ["Trading", "Reinforcement Learning", "LLM"],
     summary:
-      "Backtesting and paper trading of strategies on Kalshi prediction markets, comparing rule-based logic, a multi-armed bandit and a System 1 LLM. Alpha spending schedules allow early stopping of experiments.",
+      "Backtesting and paper trading of strategies on Kalshi prediction markets, comparing rule-based logic, a multi-armed bandit and a System 1 LLM. Strategies run live on real-time market data with continuous monitoring, and alpha spending schedules allow early stopping of experiments.",
     tech: ["Rust", "SQLite", "React", "vLLM"],
   },
   {
