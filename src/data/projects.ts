@@ -51,6 +51,16 @@ export const projects: Project[] = [
     demo: "https://www.alphadesk.markets",
   },
   {
+    title: "Kalshi Paper Trading Desk",
+    context: "Prediction markets · Paper trading",
+    featured: true,
+    proprietary: true,
+    tags: ["Trading", "Reinforcement Learning", "LLM"],
+    summary:
+      "Backtesting and paper trading of strategies on Kalshi prediction markets, comparing rule-based logic, a multi-armed bandit and a System 1 LLM. Alpha spending schedules allow early stopping of experiments.",
+    tech: ["Rust", "SQLite", "React", "vLLM"],
+  },
+  {
     title: "High-Frequency Trading Strategy Development",
     context: "UIUC · FIN 556",
     featured: true,
