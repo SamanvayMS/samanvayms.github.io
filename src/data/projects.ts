@@ -51,8 +51,8 @@ export const projects: Project[] = [
     demo: "https://www.alphadesk.markets",
   },
   {
-    title: "Kalshi Paper Trading Desk",
-    context: "Prediction markets · Paper trading",
+    title: "Kalshi Trading Desk",
+    context: "Prediction markets",
     featured: true,
     proprietary: true,
     tags: ["Trading", "Reinforcement Learning", "LLM"],
